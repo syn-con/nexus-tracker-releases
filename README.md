@@ -10,6 +10,21 @@ Nexus Tracker is a small desktop timer for Nexus. This page is where you downloa
 
 You need a Nexus account. You sign in with Microsoft, in your browser.
 
+## Track your time without opening the website
+
+For everyday time tracking you don't need the Nexus website. The app shows your open tasks in a small
+window, and what you do in it is saved in Nexus right away.
+
+| Start and stop | Add a note | Create a task |
+|---|---|---|
+| <img src="pictures/timer.png" width="270" alt="The main window: today's hours, the running timer, and a list of tasks with Start and Stop buttons"> | <img src="pictures/note.png" width="270" alt="A window that asks what you worked on, with a text box and the buttons Keep running and Stop timer"> | <img src="pictures/new-task.png" width="270" alt="A new task: the chosen project and epic, a title, and the button Create"> |
+| Find your task and click Start. Click Stop when you are done. | When you stop, write what you did. Some tasks need a note. | Choose a project and an epic, and type a title. |
+
+The app follows your light or dark mode and accent colour from Nexus. You still need the website for
+other things, such as changing hours you logged earlier.
+
+The tasks in these pictures are made up.
+
 ## What it does
 
 - Shows your hours for today and the running timer.
