@@ -20,6 +20,6 @@ jobs:
         run: |
           tag="${GITHUB_REF_NAME#incoming/}"
           # Complete before anyone can see it.
-          gh release create "$tag" files/* --draft --target main --title "Nexus Tracker ${tag#v}" --notes "Nexus Tracker ${tag#v} for Windows and Mac."
+          gh release create "$tag" files/* --draft --target main --title "Nexus Tracker ${tag#v}" --notes-file .github/release-notes.md
           gh release edit "$tag" --draft=false --latest
           gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
