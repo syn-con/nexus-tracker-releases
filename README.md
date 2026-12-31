@@ -1,38 +1,80 @@
 # Nexus Tracker
 
-Downloads of Nexus Tracker, the timer for Nexus. You need a Nexus account to use it.
+Nexus Tracker is a small desktop timer for Nexus. This page is where you download it.
+
+| Your computer | Download | It needs |
+|---|---|---|
+| Windows | [nexus-tracker-setup.exe](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-setup.exe) | Windows 10 or later |
+| Mac | [nexus-tracker-mac.dmg](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-mac.dmg) | Apple silicon (M1 or later), macOS 15 or later |
+| Linux | [One command](#linux) | Ubuntu 22.04, Debian 12 or anything newer |
+
+You need a Nexus account. You sign in with Microsoft, in your browser.
+
+## What it does
+
+- Shows your hours for today and the running timer.
+- Starts and stops the timer on your own tasks.
+- Creates a new task.
+- Stays in the tray (Windows, Linux) or in the menu bar (Mac) when you close the window.
+- Can stop the timer when you are away from the computer. The switch is in the menu of its icon.
+- Can start when you log in. It asks you once, and the switch is in the same menu.
 
 ## Windows
 
-[Download nexus-tracker-setup.exe](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-setup.exe) and open it.
-It needs Windows 10 or later, or Windows 11 on a computer with an Arm processor.
+For Windows 10 or later on Intel and AMD processors, and Windows 11 on Arm. The file is the same
+for both. You do not need administrator rights.
 
-The publisher is Synergy Consulting. Windows may still warn about a new version: choose "More info",
-check the publisher, then "Run anyway".
+1. Download [nexus-tracker-setup.exe](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-setup.exe) and open it.
+2. Follow the installer. It opens Nexus Tracker at the end.
+3. Sign in with Microsoft.
+
+The installer is signed by Synergy Consulting.
 
 ## Mac
 
-For Macs with Apple silicon (M1 or later).
-[Download nexus-tracker-mac.dmg](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-mac.dmg),
-open it and drag Nexus Tracker to Applications:
+For Macs with Apple silicon (M1 or later) and macOS 15 or later.
 
-<img src="pictures/mac-install.png" width="560" alt="The disk image: Nexus Tracker, an arrow and the Applications folder">
+1. Download [nexus-tracker-mac.dmg](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-mac.dmg) and open it.
+2. Drag Nexus Tracker to Applications:
 
-macOS blocks the app the first time: allow it in System Settings, Privacy & Security, "Open Anyway".
-It then asks whether Nexus Tracker may show notifications. After an update it may ask for your
-password, to read your sign-in from Keychain: choose "Always Allow".
+   <img src="pictures/mac-install.png" width="560" alt="The window that opens from the download: the Nexus Tracker icon, an arrow, and the Applications folder">
+
+3. Open Nexus Tracker from Applications. macOS blocks it the first time. This is expected.
+4. Open System Settings, go to Privacy & Security, and click "Open Anyway".
+5. Sign in with Microsoft.
+
+Two more questions you may see:
+
+- **Notifications.** macOS may ask whether Nexus Tracker may show notifications. They tell you
+  when your timer was stopped.
+- **Your password, after an update.** macOS may ask for your password so that the app can read
+  your sign-in from Keychain. Choose "Always Allow".
 
 ## Linux
 
-For Intel, AMD and Arm processors, on Ubuntu 22.04, Debian 12 or anything newer:
+For Intel, AMD and Arm processors, on Ubuntu 22.04, Debian 12 or anything newer.
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/syn-con/nexus-tracker-releases/main/install.sh | sh
-```
+1. Run this command in a terminal:
 
-Then open Nexus Tracker from your launcher. Install `secret-tool` too, which keeps your sign-in:
-the package is `libsecret-tools` on Ubuntu and Debian, `libsecret` on Fedora and Arch.
+   ```sh
+   curl -fsSL https://raw.githubusercontent.com/syn-con/nexus-tracker-releases/main/install.sh | sh
+   ```
+
+2. Make sure `secret-tool` is installed. It keeps your sign-in. The package is `libsecret-tools`
+   on Ubuntu and Debian, and `libsecret` on Fedora and Arch.
+3. Open Nexus Tracker from your launcher and sign in with Microsoft.
 
 ## Updates
 
-The app tells you when there is a newer version and can update itself.
+When there is a newer version, "Update now" appears at the top right of the app. Click it once:
+the app downloads the new version, checks it, and opens again.
+
+The version you have is shown at the bottom right of the window. If you see no version there, you
+have a version older than 0.1.4.
+
+**Versions 0.1.1 and 0.1.2** used a test server. If you have one of them, please update. You will
+have to sign in again.
+
+## All versions
+
+Every version is on the [releases page](https://github.com/syn-con/nexus-tracker-releases/releases).
