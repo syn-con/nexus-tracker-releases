@@ -7,14 +7,20 @@ Downloads of Nexus Tracker, the timer for Nexus. You need a Nexus account to use
 [Download nexus-tracker-setup.exe](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-setup.exe) and open it.
 It needs Windows 10 or later, or Windows 11 on a computer with an Arm processor.
 
-Windows may warn about an unknown publisher: choose "More info", then "Run anyway".
+The publisher is Synergy Consulting. Windows may still warn about a new version: choose "More info",
+check the publisher, then "Run anyway".
 
 ## Mac
 
 For Macs with Apple silicon (M1 or later).
-[Download nexus-tracker-mac.zip](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-mac.zip),
-unzip it and move the app to Applications. macOS blocks it the first time: allow it in
-System Settings, Privacy & Security, "Open Anyway".
+[Download nexus-tracker-mac.dmg](https://github.com/syn-con/nexus-tracker-releases/releases/latest/download/nexus-tracker-mac.dmg),
+open it and drag Nexus Tracker to Applications:
+
+<img src="pictures/mac-install.png" width="560" alt="The disk image: Nexus Tracker, an arrow and the Applications folder">
+
+macOS blocks the app the first time: allow it in System Settings, Privacy & Security, "Open Anyway".
+It then asks whether Nexus Tracker may show notifications. After an update it may ask for your
+password, to read your sign-in from Keychain: choose "Always Allow".
 
 ## Linux
 
