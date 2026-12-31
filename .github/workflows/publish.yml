@@ -1,0 +1,25 @@
+name: Publish
+
+# The private repository pushes a release's files to incoming/v1.2.3.
+on:
+  push:
+    branches: ["incoming/v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${GITHUB_REF_NAME#incoming/}"
+          # Complete before anyone can see it.
+          gh release create "$tag" files/* --draft --target main --title "Nexus Tracker ${tag#v}" --notes "Nexus Tracker ${tag#v} for Windows and Mac."
+          gh release edit "$tag" --draft=false --latest
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
